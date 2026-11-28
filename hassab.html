@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shahd 🖤</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    font-family: Tahoma, sans-serif;
+    background: radial-gradient(circle, #32102d, #090909 75%);
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 430px;
+    padding: 35px 20px;
+    text-align: center;
+    background: #171017;
+    border: 1px solid #ff287f;
+    border-radius: 25px;
+    box-shadow: 0 0 25px #ff287f66;
+    z-index: 2;
+}
+
+h1 {
+    color: #ff287f;
+    font-size: 40px;
+    text-shadow: 0 0 15px #ff287f;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 21px;
+    line-height: 2;
+    color: #fff;
+}
+
+button {
+    margin-top: 28px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff176b, #a500ff);
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff287f88;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#message {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+#message h2 {
+    color: #ff287f;
+    font-size: 32px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px #ff287f;
+}
+
+#message p {
+    color: white;
+    font-size: 22px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.floating {
+    position: absolute;
+    bottom: -50px;
+    animation: float 7s linear forwards;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+    20% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>SHAHD 🖤</h1>
+
+    <p>
+        شهد 😂❤️
+        <br>
+        إحنا مينفعش نكمل كده...
+        <br>
+        في حاجة لازم تعرفيها 😏
+    </p>
+
+    <button id="surpriseBtn" onclick="showMessage()">
+        اضغطي هنا 😂🔥
+    </button>
+
+    <div id="message">
+        <h2>I LOVE YOU SHAHD ❤️‍🔥</h2>
+
+        <p>
+            علشان أنا بموت فيكي 😂❤️
+            <br>
+            إنتِ حكاية لوحدك 🖤
+            <br><br>
+            😂😂❤️‍🔥❤️‍🔥
+        </p>
+    </div>
+
+</div>
+
+<audio id="song" loop>
+    <source src="ححححححححححححححححح.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function showMessage() {
+
+    document.getElementById("message").style.display = "block";
+
+    document.getElementById("surpriseBtn").style.display = "none";
+
+    const song = document.getElementById("song");
+
+    song.play().catch(() => {
+        alert("اضغطي تشغيل الأغنية من المتصفح ❤️");
+    });
+}
+
+const emojis = ["❤️", "😂", "🤣", "🖤", "❤️‍🔥", "😘", "😍"];
+
+function createEmoji() {
+
+    const emoji = document.createElement("div");
+
+    emoji.className = "floating";
+
+    emoji.innerHTML = emojis[
+        Math.floor(Math.random() * emojis.length)
+    ];
+
+    emoji.style.left = Math.random() * 100 + "vw";
+
+    emoji.style.fontSize =
+        (20 + Math.random() * 25) + "px";
+
+    emoji.style.animationDuration =
+        (4 + Math.random() * 5) + "s";
+
+    document.body.appendChild(emoji);
+
+    setTimeout(() => {
+        emoji.remove();
+    }, 9000);
+}
+
+setInterval(createEmoji, 350);
+
+</script>
+<div style="
+position: fixed;
+bottom: 12px;
+width: 100%;
+text-align: center;
+color: #ff80ab;
+font-size: 14px;
+letter-spacing: 2px;
+text-shadow: 0 0 10px #ff287f;
+z-index: 5;
+">
+by Eng.y.7a55ab 🖤
+</div>
+
+</body>
+</html>
